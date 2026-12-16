@@ -23,4 +23,4 @@ Etapas del análisis realizadas:
 - Paso 5: Evaluación de impacto (experimentación A/B) con Python
 - Paso 6: Construcción del dashboard y comunicación de insights
 
-Acceso al notebook en el enlace a google colab: 
+Acceso al notebook en el enlace a google colab: https://colab.research.google.com/drive/1w2iCV_1dFYSUG-OyuD0ueuKuUioo0kR6?usp=sharing
